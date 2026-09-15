@@ -1,9 +1,9 @@
 {
   "name": "mifosx-web-app",
   "version": "1.0.0",
-  "description": "Mifos® X Web App is the default web application built on top of the Apache Fineract® platform for the Mifos® user community leveraging the popular Angular framework.",
+  "description": "Mifos\u00ae X Web App is the default web application built on top of the Apache Fineract\u00ae platform for the Mifos\u00ae user community leveraging the popular Angular framework.",
   "keywords": [
-    "mifos®",
+    "mifos\u00ae",
     "openmf",
     "fineract",
     "angular"
@@ -13,10 +13,10 @@
   "scripts": {
     "prepare": "husky",
     "ng": "ng",
-    "build": "node version.js && npm run env -s && ng build --configuration production --output-hashing=none",
-    "build:prod": "node version.js && node --max-old-space-size=16384 ./node_modules/@angular/cli/bin/ng build --configuration production --output-hashing=none",
-    "start": "npm run env -s && ng serve --proxy-config proxy.conf.js",
-    "start:local": "npm run env -s && ng serve --proxy-config proxy.localhost.conf.js",
+    "build": "node init && node version.js && npm run env -s && ng build --configuration production --output-hashing=none",
+    "build:prod": "node init && node version.js && node --max-old-space-size=16384 ./node_modules/@angular/cli/bin/ng build --configuration production --output-hashing=none",
+    "start": "node init && npm run env -s && ng serve --proxy-config proxy.conf.js",
+    "start:local": "node init && npm run env -s && ng serve --proxy-config proxy.localhost.conf.js",
     "serve:dev": "npm run env -s && ng serve --source-map",
     "serve:sw": "npm run build -s && npx http-server ./dist -p 4200",
     "lint": "eslint . && stylelint \"src/**/*.scss\" && prettier . --check && htmlhint \"src\" --config .htmlhintrc",
